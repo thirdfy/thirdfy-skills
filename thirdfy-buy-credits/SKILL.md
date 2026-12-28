@@ -9,7 +9,7 @@ metadata: {"openclaw":{"requires":{"env":["THIRDFY_AGENT_API_KEY"]},"primaryEnv"
 
 # Thirdfy credits
 
-Thirdfy charges credits for the actions it runs, and checks the balance before each one. Each account also gets a small number of free requests a day, used only when the paid balance can't cover an action.
+Thirdfy charges credits for the actions it runs, and checks the balance before each one. Each account also gets a small number of free requests a day. They pay for data reads only, before the balance does. Trades, prediction market data and premium sources are always paid from the balance.
 
 ## Required Environment
 
